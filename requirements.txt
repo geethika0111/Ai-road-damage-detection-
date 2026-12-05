@@ -1,0 +1,7 @@
+streamlit
+ultralytics
+pillow
+geopy
+folium
+streamlit-folium
+reportlab
